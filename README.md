@@ -25,9 +25,7 @@ Moves files, folders and installed games between two Windows PCs on the same net
 
 Six chapters, a character that walks a Phaser map, Monaco for the code and a three-stage boss at the end of each chapter. Challenge content exists for 23 languages, from Python and C to Haskell and Julia.
 
-### [Final Kampı](https://github.com/muhammertasci11/final-kampi) — ask your lecture notes questions &nbsp;·&nbsp; `TypeScript` `Next.js` `transformers.js`
-
-Point it at a folder of course PDFs and it parses, chunks and embeds them locally with `all-MiniLM-L6-v2`, then answers from the five closest passages through any OpenAI-compatible model. Parsing and embedding never leave the machine.
+[Play it](https://codecrafter-chi.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/muhammertasci11/codecrafter)
 
 ### [WebRTC signaling relay](https://github.com/muhammertasci11/webrtc-remote-desktop-signaling) — browser screen sharing &nbsp;·&nbsp; `Node.js` `Socket.IO`
 
