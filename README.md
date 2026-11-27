@@ -13,7 +13,7 @@ I study mechatronics engineering in Istanbul and write software: Windows desktop
 
 ## Selected work
 
-**Dosyaktar** — LAN transfer for Windows &nbsp;·&nbsp; `C#` `WPF` `.NET 8`
+### Dosyaktar — LAN transfer for Windows &nbsp;·&nbsp; `C#` `WPF` `.NET 8`
 
 Moves files, folders and installed games between two Windows PCs on the same network. Files are split into 8 MB chunks and carried over 32 parallel TCP channels; devices pair with a 6-digit PIN, so there is no account and no cloud round trip. Seven game store libraries are scanned and the game is registered on the target machine. A phone can send and receive through its own browser. It ships as one self-contained `.exe` with six languages and eight themes, and the interface is measured at WCAG AA contrast.
 
@@ -21,8 +21,24 @@ Moves files, folders and installed games between two Windows PCs on the same net
 
 [Download for Windows](https://github.com/muhammertasci11/Dosyaktar/releases/latest) &nbsp;·&nbsp; [Source](https://github.com/muhammertasci11/Dosyaktar) &nbsp;·&nbsp; [Website](https://muhammertasci11.github.io/Dosyaktar/)
 
+### [CodeCrafter](https://github.com/muhammertasci11/codecrafter) — a programming course that plays like an RPG &nbsp;·&nbsp; `TypeScript` `Next.js` `Phaser`
+
+Six chapters, a character that walks a Phaser map, Monaco for the code and a three-stage boss at the end of each chapter. Challenge content exists for 23 languages, from Python and C to Haskell and Julia.
+
+### [Final Kampı](https://github.com/muhammertasci11/final-kampi) — ask your lecture notes questions &nbsp;·&nbsp; `TypeScript` `Next.js` `transformers.js`
+
+Point it at a folder of course PDFs and it parses, chunks and embeds them locally with `all-MiniLM-L6-v2`, then answers from the five closest passages through any OpenAI-compatible model. Parsing and embedding never leave the machine.
+
+### [WebRTC signaling relay](https://github.com/muhammertasci11/webrtc-remote-desktop-signaling) — browser screen sharing &nbsp;·&nbsp; `Node.js` `Socket.IO`
+
+Session code plus PIN, one `Map` of live sessions, and a handshake that gets out of the way so the video goes peer to peer. No media server.
+
 ## Toolbox
 
 - **Desktop** — C# · .NET 8 · WPF
 - **Automation** — Python · Playwright · LLM integration
 - **Web** — TypeScript · Next.js · React
+
+## Elsewhere
+
+[Dosyaktar website](https://muhammertasci11.github.io/Dosyaktar/) &nbsp;·&nbsp; [Releases](https://github.com/muhammertasci11/Dosyaktar/releases) &nbsp;·&nbsp; [All repositories](https://github.com/muhammertasci11?tab=repositories)
