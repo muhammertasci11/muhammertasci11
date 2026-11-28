@@ -9,7 +9,6 @@ I study mechatronics engineering in Istanbul and write software: Windows desktop
 
 - **Dosyaktar 2.3** — LAN file and game transfer for Windows. Six languages, eight themes, seven game stores, one 77 MB file.
 - **Antigravity** — an agentic engineering core for Windows desktop automation. In private development.
-- **B.Sc. Mechatronics Engineering** — in progress.
 
 ## Selected work
 
