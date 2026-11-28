@@ -14,7 +14,7 @@ I study mechatronics engineering in Istanbul and write software: Windows desktop
 
 ### Dosyaktar — LAN transfer for Windows &nbsp;·&nbsp; `C#` `WPF` `.NET 8`
 
-Moves files, folders and installed games between two Windows PCs on the same network. Files are split into 8 MB chunks and carried over 32 parallel TCP channels; devices pair with a 6-digit PIN, so there is no account and no cloud round trip.
+Moves files, folders and installed games between two Windows PCs on the same network. Files travel in 8 MB chunks over up to 32 parallel TCP channels; devices pair with a 6-digit PIN, so there is no account and no cloud round trip.
 
 Seven game store libraries are scanned and the game is registered on the target machine, and a phone can send and receive through its own browser. It ships as one self-contained `.exe` with six languages and eight themes, and the interface is measured at WCAG AA contrast.
 
