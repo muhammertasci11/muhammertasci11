@@ -21,9 +21,11 @@ Moves files, folders and installed games between two Windows PCs on the same net
 
 [Download for Windows](https://github.com/muhammertasci11/Dosyaktar/releases/latest) &nbsp;·&nbsp; [Source](https://github.com/muhammertasci11/Dosyaktar) &nbsp;·&nbsp; [Website](https://muhammertasci11.github.io/Dosyaktar/)
 
-### [CodeCrafter](https://github.com/muhammertasci11/codecrafter) — a programming course that plays like an RPG &nbsp;·&nbsp; `TypeScript` `Next.js` `Phaser`
+### [CodeCrafter](https://github.com/muhammertasci11/codecrafter) — a programming course that plays like an RPG &nbsp;·&nbsp; `TypeScript` `Next.js` `Monaco`
 
-Six chapters, a character that walks a Phaser map, Monaco for the code and a three-stage boss at the end of each chapter. Challenge content exists for 23 languages, from Python and C to Haskell and Julia.
+Six chapters, three challenges each, and a three-stage boss behind every one of them; a chapter stays locked until the previous boss falls. Monaco is the editor and submitted code runs on the server, so the failing assertion you see is the one your program produced. Challenge content exists for 23 languages, from Python and C to Haskell and Julia.
+
+<a href="https://codecrafter-chi.vercel.app"><img src="https://raw.githubusercontent.com/muhammertasci11/codecrafter/master/docs/shots/challenge.jpg" width="100%" alt="CodeCrafter challenge screen — Monaco editor, challenge text and run button"></a>
 
 [Play it](https://codecrafter-chi.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/muhammertasci11/codecrafter)
 
