@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Muhammer Taşçı — mechatronics engineering student, software and automation developer, Istanbul" width="100%">
 </picture>
 
-I study mechatronics engineering in Istanbul and write software: Windows desktop apps in C# / .NET, browser and AI automation in Python, web front ends in TypeScript. Most of what I build starts as a tool I need myself and ends up as one self-contained executable with no installer.
+I'm **Muhammer Taşçı**. I study mechatronics engineering in Istanbul and write software: Windows desktop apps in C# / .NET, browser and AI automation in Python, web front ends in TypeScript. Most of what I build starts as a tool I need myself and ends up as one self-contained executable with no installer.
 
 ## Currently
 
